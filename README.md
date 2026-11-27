@@ -16,9 +16,14 @@ Proyecto desarrollado en Python para controlar un robot Finch 2.0 mediante coman
 *Finch 2.0
 *BirdBrain API
 
+Configuración adicional
+Este proyecto utiliza el modelo de reconocimiento de voz:
+
+vosk-model-small-es-0.42
+El modelo debe descargarse por separado.
+
 ##Evidencias
 Las pruebas de funcionamiento, videos y avances del proyecto se encuentran en la siguiente carpeta de Google Drive:
-
 
 ##Estado del proyecto
 🚧 En desarrollo.
